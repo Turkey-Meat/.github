@@ -4,6 +4,7 @@
 
 * 📋 Навигация по текущим задачам и статусам **[Канбан-доска идей (Projects)](https://github.com/orgs/Turkey-Meat/projects/1)**;
 * 💬 Брейншторминг и детальный разбор концептов **[Обсуждения (Discussions)](https://github.com/orgs/Turkey-Meat/discussions)**;
+* [CoopLabUE](https://github.com/Turkey-Meat/coop-lab-UE)
 
 ---
 
